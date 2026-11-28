@@ -3,7 +3,7 @@ layout: default
 title: Polska Mafia
 ---
 
-# Québec
+# Polska Mafia
 
 Polska Mafia has been created by `_Mizukiii_` by the town `Floki`
 
