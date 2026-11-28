@@ -38,7 +38,7 @@ title: Enchants
 |**Fortune**|3|Increases the possible yield per ore|
 |**Mending**|1|Repairing items with EXP|
 |**Silk Touch**|1|Breaks the block as it is (same thing with spawners)|
-|**Tunneler**|1|Breaks blocks in an area of 3x3, disabled when crouched|
+|**Tunnel**|3|Breaks blocks in an area of 3x3 if level 3, disabled when crouched|
 |**Unbreaking**|3|Reduces the chances of losing durability|
 
 # Shovel Enchants
