@@ -12,5 +12,6 @@ title: Plants
 |Wild Strawberries|80|430|1|350|12m|1750$/h|
 |Peas|3.5k|1125|8|5500k|8h|687.50$/h|
 |Tomato|525|550|4|1675|1h33|1080$/h|
+|Zucchini|300|2k|1|1.7k|1h50|927$/h|
 |Wasabi|2.5k|7k|1|4.5k|5h|900$/h|
 |Courgette|5k|14k|1|9k|10h|900$/h|
