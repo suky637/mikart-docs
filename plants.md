@@ -14,4 +14,4 @@ title: Plants
 |Tomato|525|550|4|1675|1h33|1080$/h|
 |Zucchini|300|2k|1|1.7k|1h50|927$/h|
 |Wasabi|2.5k|7k|1|4.5k|5h|900$/h|
-|Courgette|5k|14k|1|9k|10h|900$/h|
+|Courgette|5k|18k|1|13k|10h|1300$/h|
