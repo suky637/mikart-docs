@@ -15,3 +15,4 @@ title: Plants
 |Zucchini|300|2k|1|1.7k|1h50|927$/h|
 |Wasabi|2.5k|8.5k|1|6k|5h|1200$/h|
 |Courgette|5k|18k|1|13k|10h|1300$/h|
+|Broccoli|2650|2350|6|11.45k|5h|2290$/h|
